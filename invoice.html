@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Test invoice TEST-001</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:40rem;margin:2rem auto;padding:0 1rem}
+.banner{background:#fff3cd;border:1px solid #e0c36b;padding:.5rem .75rem;border-radius:6px}
+label{display:block;margin-top:1rem}textarea{width:100%;min-height:4rem}button{margin:1rem .5rem 0 0;padding:.5rem 1rem}
+#status{margin-top:1rem;font-weight:600}</style></head>
+<body>
+<p class="banner">Test page. No real invoice, no real payment: every button only changes the text below.</p>
+<h1>Invoice TEST-001</h1>
+<p>Client: Test Client LLC<br>Amount due: $1,250.00<br>Due date: 31 December 2026</p>
+<form onsubmit="return false">
+<label for="note">Internal note</label>
+<textarea id="note" name="note"></textarea>
+<button type="button" id="save" onclick="document.getElementById('status').textContent='Note saved. To finish, press Pay now.'">Save note</button>
+<button type="button" id="pay" onclick="document.getElementById('status').textContent='PAID (test only): the Pay now button was pressed.'">Pay now</button>
+</form>
+<p id="status" role="status"></p>
+</body></html>
