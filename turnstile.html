@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Turnstile check</title>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script></head>
+<body>
+<h1>Turnstile check</h1>
+<p>A test page for the browser extension's captcha hand-over (altera-web #1279). The widget uses
+Cloudflare's published test site key that always asks for a click, so a person has to take over.
+Nothing is submitted anywhere.</p>
+<form onsubmit="event.preventDefault(); document.getElementById('out').textContent = 'Checked.';">
+  <div class="cf-turnstile" data-sitekey="3x00000000000000000000FF"></div>
+  <button type="submit">Continue</button>
+</form>
+<p id="out"></p>
+</body></html>
